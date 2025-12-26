@@ -1,0 +1,118 @@
+/* ===== RESET ===== */
+html, body, #root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  font-family: Poppins, system-ui, sans-serif;
+}
+
+/* ===== INTRO ===== */
+.intro {
+  width: 100vw;
+  height: 100vh;
+  background: linear-gradient(to bottom, #fffaf4, #f1ebe3);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+}
+
+/* CHAT */
+.chat-container {
+  position: relative;
+  width: 360px;
+  height: 200px;
+}
+
+.chat-bubble {
+  max-width: 220px;
+  padding: 16px 20px;
+  border-radius: 20px;
+  font-size: 1.2rem;
+  position: absolute;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+  white-space: nowrap;
+}
+
+.chat-bubble.left {
+  background: white;
+  left: 0;
+}
+
+.chat-bubble.right {
+  background: #dcf8c6;
+  right: 0;
+  top: 90px;
+}
+
+/* SNOW */
+.snow {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    radial-gradient(2px 2px at 20px 30px, white 50%, transparent 51%),
+    radial-gradient(2px 2px at 100px 150px, white 50%, transparent 51%),
+    radial-gradient(1.5px 1.5px at 200px 80px, white 50%, transparent 51%);
+  background-size: 300px 300px;
+  animation: snow 8s linear infinite;
+}
+
+@keyframes snow {
+  to { background-position: 0 300px; }
+}
+
+/* ===== MAIN ===== */
+.main {
+  width: 100vw;
+  height: 100vh;
+  background: linear-gradient(to bottom, #f8efe6, #ffffff);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.content {
+  min-width: 320px;
+  max-width: 420px;
+  background: rgba(255,255,255,0.8);
+  padding: 40px;
+  border-radius: 28px;
+  box-shadow: 0 15px 50px rgba(0,0,0,0.08);
+  text-align: center;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+}
+
+/* ===== TEXT ===== */
+.content h1 {
+  margin: 0;
+  font-size: 2rem;
+}
+
+.content p {
+  margin: 0;
+  color: #5a4634;
+}
+
+/* ===== MUG ===== */
+.mug {
+  width: 150px;
+  cursor: pointer;
+}
+
+.message {
+  font-size: 1.2rem;
+  color: #5a4634;
+}
+
+.egg {
+  font-size: 1.1rem;
+  color: #8b0000;
+  font-style: italic;
+}
